@@ -2,13 +2,16 @@
 
 > **Read-only archive of released versions of captchala/flarum.** Not for installation: use [Packagist](https://packagist.org/packages/captchala/flarum) or the [upstream repository](https://github.com/Captcha-La/captchala-flarum).
 
-**0** versions archived · Latest: [`v1.1.0`](https://github.com/flarchive/captcha-la-captchala-flarum/tree/archive/v1.1.0) · License: `MIT` · Flarum: `^2.0.0`
+**4** versions archived · Latest: [`v1.1.0`](https://github.com/flarchive/captcha-la-captchala-flarum/tree/archive/v1.1.0) · License: `MIT` · Flarum: `^2.0.0`
 
 ## Archived Versions
 
 | Version | Released | Flarum | Source |
 |---|---|---|---|
-| — | — | — | — |
+| `1.0.0` | 2026-05-08 | `^2.0.0` | [Browse](https://github.com/flarchive/captcha-la-captchala-flarum/tree/archive/v1.0.0) |
+| `v1.0.1` | 2026-06-20 | `^2.0.0` | [Browse](https://github.com/flarchive/captcha-la-captchala-flarum/tree/archive/v1.0.1) |
+| `v1.0.2` | 2026-06-20 | `^2.0.0` | [Browse](https://github.com/flarchive/captcha-la-captchala-flarum/tree/archive/v1.0.2) |
+| `v1.1.0` | 2026-11-27 | `^2.0.0` | [Browse](https://github.com/flarchive/captcha-la-captchala-flarum/tree/archive/v1.1.0) |
 
 Catalog entry: [packages/captcha-la-captchala-flarum.json](https://github.com/flarchive/archive-index/blob/main/packages/captcha-la-captchala-flarum.json)
 
